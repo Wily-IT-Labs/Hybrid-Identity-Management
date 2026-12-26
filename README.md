@@ -18,7 +18,6 @@ The projects simulate real-world enterprise scenarios involving identity provisi
 - VMware Workstation
 - Microsoft Authenticator
 
-## 📂 Hands-on Labs
 
 ## 📂 Hands-on Labs
 
