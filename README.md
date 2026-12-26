@@ -20,12 +20,14 @@ The projects simulate real-world enterprise scenarios involving identity provisi
 
 ## 📂 Hands-on Labs
 
+## 📂 Hands-on Labs
+
 | Lab | Project | Status |
-|-----|---------|--------|
+|:---:|---------|:------:|
 | 01 | [Hybrid Identity & User Lifecycle Management](./01-Hybrid-Identity/) | ✅ Completed |
-| 02 | Hybrid Password Reset & Password Writeback | 🔜 Planned |
-| 03 | Microsoft Entra Hybrid Join | 🔜 Planned |
-| 04 | Automatic Intune Enrollment | 🔜 Planned |
+| 02 | [Hybrid Security Groups & SharePoint Access Management](./02-Hybrid-Security-Groups/) | ✅ Completed |
+| 03 | [Hybrid Identity Troubleshooting & User Recovery](./03-Hybrid-Identity-Recovery/) | ✅ Completed |
+| 04 | [Hybrid SSPR & Password Writeback](./04-Hybrid-SSPR-Password-Writeback/) | ✅ Completed |
 
 ## 🎯 Skills Demonstrated
 
